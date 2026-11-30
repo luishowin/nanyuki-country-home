@@ -17,13 +17,16 @@
   </url>
   <url>
     <loc>https://nanyukicountryhome.com/gallery</loc>
-    <lastmod>2026-10-12</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <image:image><image:loc>https://nanyukicountryhome.com/assets/img/gal-living-corner.avif</image:loc></image:image>
     <image:image><image:loc>https://nanyukicountryhome.com/assets/img/gal-living-fireplace.avif</image:loc></image:image>
     <image:image><image:loc>https://nanyukicountryhome.com/assets/img/gal-bedroom-main.avif</image:loc></image:image>
+    <image:image><image:loc>https://nanyukicountryhome.com/assets/img/gal-bedroom-sunlit.avif</image:loc></image:image>
     <image:image><image:loc>https://nanyukicountryhome.com/assets/img/gal-bedroom-chairs.avif</image:loc></image:image>
     <image:image><image:loc>https://nanyukicountryhome.com/assets/img/gal-kitchen.avif</image:loc></image:image>
+    <image:image><image:loc>https://nanyukicountryhome.com/assets/img/gal-kitchen-cooking.avif</image:loc></image:image>
     <image:image><image:loc>https://nanyukicountryhome.com/assets/img/gal-seating.avif</image:loc></image:image>
+    <image:image><image:loc>https://nanyukicountryhome.com/assets/img/gal-window-tea.avif</image:loc></image:image>
     <image:image><image:loc>https://nanyukicountryhome.com/assets/img/gal-sitting-mirror.avif</image:loc></image:image>
     <image:image><image:loc>https://nanyukicountryhome.com/assets/img/gal-terrace.avif</image:loc></image:image>
     <image:image><image:loc>https://nanyukicountryhome.com/assets/img/gal-mtkenya-dusk.avif</image:loc></image:image>
@@ -38,7 +41,8 @@
   </url>
   <url>
     <loc>https://nanyukicountryhome.com/amenities</loc>
-    <lastmod>2026-09-04</lastmod>
+    <lastmod>2026-11-30</lastmod>
+    <image:image><image:loc>https://nanyukicountryhome.com/assets/img/gal-kitchen-cooking.avif</image:loc></image:image>
   </url>
   <url>
     <loc>https://nanyukicountryhome.com/attractions</loc>

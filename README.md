@@ -72,7 +72,7 @@ output directory setting has to say `docs`, or the deployment serves nothing.
 Then confirm the deploy actually landed — the apex, not `github.io`:
 
 ```bash
-curl -s https://nanyukicountryhome.com/sitemap.xml | grep -c image:loc          # expect 28
+curl -s https://nanyukicountryhome.com/sitemap.xml | grep -c image:loc          # expect 32
 curl -s -o /dev/null -w "%{http_code}\n" https://nanyukicountryhome.com/privacy # expect 200
 curl -s https://nanyukicountryhome.com/ | grep -c REPLACE-WITH-DOMAIN            # expect 0
 ```
